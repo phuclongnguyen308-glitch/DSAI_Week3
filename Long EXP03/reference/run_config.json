@@ -1,0 +1,196 @@
+{
+  "python": "3.13.18",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "configs": [
+    [
+      "Dummy",
+      "FS2",
+      "full"
+    ],
+    [
+      "LR",
+      "FS2",
+      "full"
+    ],
+    [
+      "DT",
+      "FS2",
+      "full"
+    ],
+    [
+      "RF",
+      "FS2",
+      "full"
+    ],
+    [
+      "LR",
+      "FS1",
+      "full"
+    ],
+    [
+      "DT",
+      "FS1",
+      "full"
+    ],
+    [
+      "RF",
+      "FS1",
+      "full"
+    ],
+    [
+      "LR",
+      "FS3",
+      "full"
+    ],
+    [
+      "DT",
+      "FS3",
+      "full"
+    ],
+    [
+      "RF",
+      "FS3",
+      "full"
+    ],
+    [
+      "LR",
+      "FS2_A",
+      "full"
+    ],
+    [
+      "DT",
+      "FS2_A",
+      "full"
+    ],
+    [
+      "RF",
+      "FS2_A",
+      "full"
+    ],
+    [
+      "Dummy",
+      "FS2",
+      "B"
+    ],
+    [
+      "LR",
+      "FS2",
+      "B"
+    ],
+    [
+      "DT",
+      "FS2",
+      "B"
+    ],
+    [
+      "RF",
+      "FS2",
+      "B"
+    ]
+  ],
+  "feature_sets": {
+    "FS1": [
+      "Warehouse_block",
+      "Mode_of_Shipment",
+      "Customer_care_calls",
+      "Customer_rating",
+      "Cost_of_the_Product",
+      "Prior_purchases",
+      "Product_importance",
+      "Gender",
+      "Discount_offered",
+      "Weight_in_gms"
+    ],
+    "FS2": [
+      "Warehouse_block",
+      "Mode_of_Shipment",
+      "Cost_of_the_Product",
+      "Prior_purchases",
+      "Product_importance",
+      "Gender",
+      "Discount_offered",
+      "Weight_in_gms"
+    ],
+    "FS3": [
+      "Warehouse_block",
+      "Mode_of_Shipment",
+      "Cost_of_the_Product",
+      "Product_importance",
+      "Discount_offered",
+      "Weight_in_gms"
+    ],
+    "FS2_A": [
+      "Warehouse_block",
+      "Mode_of_Shipment",
+      "Cost_of_the_Product",
+      "Prior_purchases",
+      "Product_importance",
+      "Gender"
+    ]
+  },
+  "grids": {
+    "LR": {
+      "clf__C": [
+        "0.01",
+        "0.1",
+        "1",
+        "10"
+      ],
+      "clf__class_weight": [
+        "None",
+        "balanced"
+      ]
+    },
+    "DT": {
+      "clf__max_depth": [
+        "3",
+        "5",
+        "10",
+        "None"
+      ],
+      "clf__min_samples_split": [
+        "2",
+        "5",
+        "10"
+      ],
+      "clf__min_samples_leaf": [
+        "1",
+        "5",
+        "10"
+      ]
+    },
+    "RF": {
+      "clf__n_estimators": [
+        "100",
+        "200",
+        "300"
+      ],
+      "clf__max_depth": [
+        "5",
+        "10",
+        "20",
+        "None"
+      ],
+      "clf__min_samples_leaf": [
+        "1",
+        "5",
+        "10"
+      ],
+      "clf__class_weight": [
+        "None",
+        "balanced"
+      ]
+    }
+  },
+  "rf_n_iter": 20,
+  "cutoff_id": 3136
+}

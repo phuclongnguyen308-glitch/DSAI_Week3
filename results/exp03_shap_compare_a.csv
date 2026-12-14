@@ -1,0 +1,9 @@
+,Original | Full Test,B1 | Test ID≥3136
+Weight_in_gms,0.1471 ± 0.0124  (mean rank 1.0),0.1414 ± 0.0193  (mean rank 1.0)
+Discount_offered,0.1256 ± 0.0066  (mean rank 2.0),0.0955 ± 0.0119  (mean rank 3.0)
+Cost_of_the_Product,0.0893 ± 0.0138  (mean rank 3.0),0.1110 ± 0.0176  (mean rank 2.0)
+Prior_purchases,0.0456 ± 0.0094  (mean rank 4.0),0.0573 ± 0.0118  (mean rank 4.2)
+Warehouse_block,0.0363 ± 0.0093  (mean rank 5.0),0.0467 ± 0.0118  (mean rank 4.8)
+Product_importance,0.0207 ± 0.0077  (mean rank 6.8),0.0271 ± 0.0100  (mean rank 6.8)
+Gender,0.0202 ± 0.0099  (mean rank 7.2),0.0260 ± 0.0128  (mean rank 7.2)
+Mode_of_Shipment,0.0199 ± 0.0088  (mean rank 7.0),0.0259 ± 0.0112  (mean rank 7.0)

@@ -1,0 +1,9 @@
+,B1 | Test ID≥3136,A | Test ID≥3136
+Weight_in_gms,0.1414 ± 0.0193  (mean rank 1.0),— (n/a)
+Cost_of_the_Product,0.1110 ± 0.0176  (mean rank 2.0),0.0259 ± 0.0056  (mean rank 2.0)
+Discount_offered,0.0955 ± 0.0119  (mean rank 3.0),— (n/a)
+Prior_purchases,0.0573 ± 0.0118  (mean rank 4.2),0.0432 ± 0.0052  (mean rank 1.0)
+Warehouse_block,0.0467 ± 0.0118  (mean rank 4.8),0.0042 ± 0.0030  (mean rank 3.2)
+Product_importance,0.0271 ± 0.0100  (mean rank 6.8),0.0020 ± 0.0027  (mean rank 3.8)
+Gender,0.0260 ± 0.0128  (mean rank 7.2),0.0002 ± 0.0003  (mean rank 4.4)
+Mode_of_Shipment,0.0259 ± 0.0112  (mean rank 7.0),0.0012 ± 0.0024  (mean rank 4.2)

@@ -1,0 +1,67 @@
+{
+  "Original | Full Test": {
+    "perm_top3": {
+      "Discount_offered": 0.0533,
+      "Weight_in_gms": 0.0462,
+      "Cost_of_the_Product": 0.008
+    },
+    "shap_top3": {
+      "Weight_in_gms": 0.1471,
+      "Discount_offered": 0.1256,
+      "Cost_of_the_Product": 0.0893
+    },
+    "shap_share_discount_weight": 0.5403
+  },
+  "B1 | Test ID≥3136": {
+    "perm_top3": {
+      "Prior_purchases": 0.001,
+      "Mode_of_Shipment": 0.0009,
+      "Weight_in_gms": 0.0003
+    },
+    "shap_top3": {
+      "Weight_in_gms": 0.1414,
+      "Cost_of_the_Product": 0.111,
+      "Discount_offered": 0.0955
+    },
+    "shap_share_discount_weight": 0.4463
+  },
+  "A | Full Test": {
+    "perm_top3": {
+      "Prior_purchases": 0.0397,
+      "Cost_of_the_Product": 0.0191,
+      "Warehouse_block": 0.0009
+    },
+    "shap_top3": {
+      "Prior_purchases": 0.0412,
+      "Cost_of_the_Product": 0.0257,
+      "Warehouse_block": 0.0044
+    },
+    "shap_share_discount_weight": 0.0
+  },
+  "A | Test ID≥3136": {
+    "perm_top3": {
+      "Prior_purchases": 0.0032,
+      "Warehouse_block": 0.0017,
+      "Gender": 0.0004
+    },
+    "shap_top3": {
+      "Prior_purchases": 0.0432,
+      "Cost_of_the_Product": 0.0259,
+      "Warehouse_block": 0.0042
+    },
+    "shap_share_discount_weight": 0.0
+  },
+  "B2 | Test ID≥3136": {
+    "perm_top3": {
+      "Mode_of_Shipment": 0.0014,
+      "Gender": 0.001,
+      "Prior_purchases": -0.0007
+    },
+    "shap_top3": {
+      "Weight_in_gms": 0.1386,
+      "Cost_of_the_Product": 0.1353,
+      "Discount_offered": 0.0742
+    },
+    "shap_share_discount_weight": 0.3733
+  }
+}

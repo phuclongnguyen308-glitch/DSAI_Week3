@@ -1,0 +1,6 @@
+case,rule,ID,label,p,outcome_at_0_50,n_ties_exact,n_ties_3dp,top_shap
+A,A_late_ID_le3135_highest_p,3,1,1.0,TP,603,603,"Weight_in_gms +0.201, Discount_offered +0.201, Product_importance -0.012"
+B,B_late_ID_ge3136_highest_p,3140,1,1.0,TP,308,308,"Cost_of_the_Product +0.186, Mode_of_Shipment +0.151, Weight_in_gms +0.048"
+C,C_ontime_ID_ge3136_lowest_p,3148,0,0.0,TN,498,498,"Weight_in_gms -0.254, Discount_offered -0.158, Cost_of_the_Product -0.111"
+D,D_ontime_highest_p,3141,0,1.0,FP,389,389,"Weight_in_gms +0.125, Product_importance +0.120, Cost_of_the_Product +0.057"
+E,E_late_lowest_p,245,1,0.0,FN,402,402,"Warehouse_block -0.289, Weight_in_gms -0.125, Prior_purchases -0.108"
